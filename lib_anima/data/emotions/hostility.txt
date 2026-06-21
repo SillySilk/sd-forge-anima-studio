@@ -1,0 +1,3 @@
+#polarity: negative
+annoyed | Annoyed | 😒 | annoyed, glaring, frown, skeptical eyes | One eyebrow drops low in an irritated squint while the lips press together into a tight, flat line of disapproval. | 0.95
+seething | Seething | 😠 | angry face, glaring, teeth clenched, furrowed brow | Eyebrows drawn down hard over glaring eyes, the jaw clenched tight, tensing the muscles under the skin in a silent, explosive fury. | 1.3

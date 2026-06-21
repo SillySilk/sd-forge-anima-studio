@@ -1,0 +1,3 @@
+#polarity: negative
+melancholic | Melancholic | 😔 | sad expression, downcast eyes, slight frown, melancholic glance, gloom (expression) | The eyes are softly downcast, glistening with a gentle sheen of moisture under a slightly relaxed, heavy brow as a faint downturn touches the lips. | 1.1
+despondent | Despondent | 😞 | depressed, vacant look, frown, gloom (expression), lifeless eyes | Staring forward with heavy, glazed, lifeless eyes, the features are entirely slack with desolation, the lips pressed thin and downward. | 1.3

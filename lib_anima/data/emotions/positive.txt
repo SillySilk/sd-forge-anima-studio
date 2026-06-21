@@ -1,0 +1,9 @@
+#polarity: positive
+ecstatic | Ecstatic | 🤩 | ecstatic smile, gasping, blushing, tears of joy, wide open mouth | With eyes squeezed tight in absolute ecstasy, a radiant smile stretches the cheeks upward, adorned by small, glistening tears of joy. | 1.0
+serene | Serene | 😌 | serene smile, closed eyes, relaxed expression, calm face | A soft, effortless smile rests on a completely relaxed face, the features at perfect, uninterrupted peace. | 0.7
+radiant_joy | Radiant Joy | 😄 | bright smile, sparkling eyes, raised cheeks, happy, laughing | A wide, open smile lifts the full cheeks and crinkles the corners of bright, sparkling eyes, the whole face animated with unguarded happiness. | 1.0
+tender_affection | Tender Affection | 🥰 | gentle smile, soft eyes, half-closed eyes, blush, warm expression | Soft, half-lidded eyes and a gentle, warm smile settle the face into open tenderness, the brow smooth and the cheeks lightly flushed. | 0.8
+playful | Playful | 😋 | mischievous smile, raised eyebrow, narrowed eyes, smirk, tongue out | A mischievous, lopsided grin tugs one cheek upward while one eyebrow lifts and the eyes narrow with teasing delight. | 0.9
+confident | Confident | 😏 | confident smile, smirk, lifted chin, steady gaze, closed mouth | A self-assured, closed-lip smirk sets one corner of the mouth higher than the other, the chin lifted and the gaze steady and direct. | 0.9
+content | Content | 🙂 | soft smile, calm face, relaxed brow, gentle eyes | A small, easy smile rests on a calm, settled face, the eyes soft and the brow untroubled in quiet satisfaction. | 0.7
+awe | Awe | 😮 | wide eyes, parted lips, raised eyebrows, wonder, open mouth | The eyes widen and the lips part softly in wonder, the brows lifting high as the whole face opens in captivated amazement. | 1.0

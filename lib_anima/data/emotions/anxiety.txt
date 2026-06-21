@@ -1,0 +1,3 @@
+#polarity: negative
+petrified | Petrified | 😨 | terrified expression, dilated pupils, sweating, pale skin | Staring forward with wide, frozen, completely unblinking eyes, the pupils contracted into tiny points as beads of sweat run down a pale face. | 1.45
+apprehensive | Apprehensive | 😟 | worry, looking aside, biting lip, nervous glance, sweat (expression) | The eyes are tensed and drift nervously under a slightly worried brow, the lower lip caught gently between the teeth in silent hesitation. | 1.1

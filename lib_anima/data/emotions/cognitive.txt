@@ -1,0 +1,3 @@
+#polarity: neutral
+quizzical | Quizzical | 🤨 | tilted head, raised eyebrow, skeptical smile, quizzical look | One eyebrow is arched high in curious calculation as the head tilts, a subtle, questioning smirk pulling up one corner of the lips. | 0.85
+astonished | Astonished | 😲 | wide eyes, open mouth, gasp, surprised expression | The eyes are fully circular and dilated to their maximum, the jaw dropped low in a breathless, silent gasp of total shock. | 1.1
